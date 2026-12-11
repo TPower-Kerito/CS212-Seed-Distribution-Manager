@@ -1,0 +1,503 @@
+===== Seed Distribution Manager (CS212 - Team 141) =====
+Loaded 4 initial seed batches.
+
+===== Main Menu =====
+1. Seed Inventory Menu
+2. Submit Farmer Request
+3. Process Next Request (FIFO)
+4. Undo Last Distribution (LIFO)
+5. View Pending Queue
+6. Search Request (BST)
+7. Delete Request (BST)
+8. Display All Requests (Inorder & Preorder)
+9. View Distribution History Stack
+0. Exit
+Enter your choice: abc
+Invalid input. Please enter a whole number.
+Enter your choice: 3
+No pending requests in queue to process.
+
+===== Main Menu =====
+1. Seed Inventory Menu
+2. Submit Farmer Request
+3. Process Next Request (FIFO)
+4. Undo Last Distribution (LIFO)
+5. View Pending Queue
+6. Search Request (BST)
+7. Delete Request (BST)
+8. Display All Requests (Inorder & Preorder)
+9. View Distribution History Stack
+0. Exit
+Enter your choice: 4
+No distribution history to undo.
+
+===== Main Menu =====
+1. Seed Inventory Menu
+2. Submit Farmer Request
+3. Process Next Request (FIFO)
+4. Undo Last Distribution (LIFO)
+5. View Pending Queue
+6. Search Request (BST)
+7. Delete Request (BST)
+8. Display All Requests (Inorder & Preorder)
+9. View Distribution History Stack
+0. Exit
+Enter your choice: 6
+Enter Request ID to search: 9999
+Request ID 9999 not found in BST.
+
+===== Main Menu =====
+1. Seed Inventory Menu
+2. Submit Farmer Request
+3. Process Next Request (FIFO)
+4. Undo Last Distribution (LIFO)
+5. View Pending Queue
+6. Search Request (BST)
+7. Delete Request (BST)
+8. Display All Requests (Inorder & Preorder)
+9. View Distribution History Stack
+0. Exit
+Enter your choice: 1
+
+--- Seed Inventory Menu ---
+1. Add Seed Batch
+2. Update Seed Batch
+3. Delete Seed Batch
+4. Search Seed Batch
+5. Display All Batches
+6. Sort Batches by Quantity
+0. Back to Main Menu
+Enter inventory option: 5
+
+-- Seed Inventory (4 batches) --
+[101] Wheat (Giza 171) - 500 kg - 32.5 EGP/kg
+[102] Corn (Hybrid 10) - 200 kg - 55 EGP/kg
+[103] Egyptian Clover (Berseem) - 800 kg - 45 EGP/kg
+[104] Rice (Sakha 108) - 350 kg - 38.5 EGP/kg
+
+--- Seed Inventory Menu ---
+1. Add Seed Batch
+2. Update Seed Batch
+3. Delete Seed Batch
+4. Search Seed Batch
+5. Display All Batches
+6. Sort Batches by Quantity
+0. Back to Main Menu
+Enter inventory option: 1
+Enter Batch ID: 105
+Enter Seed Name: Cotton (Giza 94)
+Enter Quantity (kg): 150
+Enter Price per kg (EGP): 62.5
+Seed batch 105 added.
+
+--- Seed Inventory Menu ---
+1. Add Seed Batch
+2. Update Seed Batch
+3. Delete Seed Batch
+4. Search Seed Batch
+5. Display All Batches
+6. Sort Batches by Quantity
+0. Back to Main Menu
+Enter inventory option: 6
+
+-- Seed Inventory (Sorted by Quantity) --
+[105] Cotton (Giza 94) - 150 kg - 62.5 EGP/kg
+[102] Corn (Hybrid 10) - 200 kg - 55 EGP/kg
+[104] Rice (Sakha 108) - 350 kg - 38.5 EGP/kg
+[101] Wheat (Giza 171) - 500 kg - 32.5 EGP/kg
+[103] Egyptian Clover (Berseem) - 800 kg - 45 EGP/kg
+
+--- Seed Inventory Menu ---
+1. Add Seed Batch
+2. Update Seed Batch
+3. Delete Seed Batch
+4. Search Seed Batch
+5. Display All Batches
+6. Sort Batches by Quantity
+0. Back to Main Menu
+Enter inventory option: 2
+Enter Batch ID to update: 105
+Enter New Quantity (kg): 180
+Enter New Price per kg (EGP): 58.0
+Batch ID 105 updated.
+
+--- Seed Inventory Menu ---
+1. Add Seed Batch
+2. Update Seed Batch
+3. Delete Seed Batch
+4. Search Seed Batch
+5. Display All Batches
+6. Sort Batches by Quantity
+0. Back to Main Menu
+Enter inventory option: 4
+Enter Batch ID to search: 105
+Found -> [105] Cotton (Giza 94) - 180 kg - 58 EGP/kg
+
+--- Seed Inventory Menu ---
+1. Add Seed Batch
+2. Update Seed Batch
+3. Delete Seed Batch
+4. Search Seed Batch
+5. Display All Batches
+6. Sort Batches by Quantity
+0. Back to Main Menu
+Enter inventory option: 3
+Enter Batch ID to delete: 105
+Batch ID 105 deleted.
+
+--- Seed Inventory Menu ---
+1. Add Seed Batch
+2. Update Seed Batch
+3. Delete Seed Batch
+4. Search Seed Batch
+5. Display All Batches
+6. Sort Batches by Quantity
+0. Back to Main Menu
+Enter inventory option: 1
+Enter Batch ID: 101
+Error: Batch ID 101 already exists.
+
+--- Seed Inventory Menu ---
+1. Add Seed Batch
+2. Update Seed Batch
+3. Delete Seed Batch
+4. Search Seed Batch
+5. Display All Batches
+6. Sort Batches by Quantity
+0. Back to Main Menu
+Enter inventory option: 0
+Returning to main menu...
+
+===== Main Menu =====
+1. Seed Inventory Menu
+2. Submit Farmer Request
+3. Process Next Request (FIFO)
+4. Undo Last Distribution (LIFO)
+5. View Pending Queue
+6. Search Request (BST)
+7. Delete Request (BST)
+8. Display All Requests (Inorder & Preorder)
+9. View Distribution History Stack
+0. Exit
+Enter your choice: 2
+Enter Request ID: 1001
+Enter Farmer Name: Ahmed Hassan
+Enter Seed Batch ID: 101
+Enter Requested Quantity (kg): 120
+Request #1001 submitted and queued (Status: Pending).
+
+===== Main Menu =====
+1. Seed Inventory Menu
+2. Submit Farmer Request
+3. Process Next Request (FIFO)
+4. Undo Last Distribution (LIFO)
+5. View Pending Queue
+6. Search Request (BST)
+7. Delete Request (BST)
+8. Display All Requests (Inorder & Preorder)
+9. View Distribution History Stack
+0. Exit
+Enter your choice: 2
+Enter Request ID: 1002
+Enter Farmer Name: Mona El-Sayed
+Enter Seed Batch ID: 104
+Enter Requested Quantity (kg): 100
+Request #1002 submitted and queued (Status: Pending).
+
+===== Main Menu =====
+1. Seed Inventory Menu
+2. Submit Farmer Request
+3. Process Next Request (FIFO)
+4. Undo Last Distribution (LIFO)
+5. View Pending Queue
+6. Search Request (BST)
+7. Delete Request (BST)
+8. Display All Requests (Inorder & Preorder)
+9. View Distribution History Stack
+0. Exit
+Enter your choice: 5
+=== Pending Requests ===
+1) Req #1001 - Ahmed Hassan (Batch 101, 120 kg) [Pending]
+2) Req #1002 - Mona El-Sayed (Batch 104, 100 kg) [Pending]
+Queue Size: 2
+Front: Req #1001 (Ahmed Hassan, 120 kg)
+Rear : Req #1002 (Mona El-Sayed, 100 kg)
+
+===== Main Menu =====
+1. Seed Inventory Menu
+2. Submit Farmer Request
+3. Process Next Request (FIFO)
+4. Undo Last Distribution (LIFO)
+5. View Pending Queue
+6. Search Request (BST)
+7. Delete Request (BST)
+8. Display All Requests (Inorder & Preorder)
+9. View Distribution History Stack
+0. Exit
+Enter your choice: 3
+Processing Req #1001 (Ahmed Hassan, Batch 101, 120 kg)...
+Request #1001 APPROVED. Deducted 120 kg from Wheat (Giza 171) (Remaining: 380 kg).
+
+===== Main Menu =====
+1. Seed Inventory Menu
+2. Submit Farmer Request
+3. Process Next Request (FIFO)
+4. Undo Last Distribution (LIFO)
+5. View Pending Queue
+6. Search Request (BST)
+7. Delete Request (BST)
+8. Display All Requests (Inorder & Preorder)
+9. View Distribution History Stack
+0. Exit
+Enter your choice: 3
+Processing Req #1002 (Mona El-Sayed, Batch 104, 100 kg)...
+Request #1002 APPROVED. Deducted 100 kg from Rice (Sakha 108) (Remaining: 250 kg).
+
+===== Main Menu =====
+1. Seed Inventory Menu
+2. Submit Farmer Request
+3. Process Next Request (FIFO)
+4. Undo Last Distribution (LIFO)
+5. View Pending Queue
+6. Search Request (BST)
+7. Delete Request (BST)
+8. Display All Requests (Inorder & Preorder)
+9. View Distribution History Stack
+0. Exit
+Enter your choice: 9
+*** Distribution History ***
+#1 (Top) Req 1002 - Mona El-Sayed - Batch 104 (100 kg)
+#2 Req 1001 - Ahmed Hassan - Batch 101 (120 kg)
+Stack Size: 2
+Top: Req #1002 - Mona El-Sayed (Batch 104, 100 kg)
+
+===== Main Menu =====
+1. Seed Inventory Menu
+2. Submit Farmer Request
+3. Process Next Request (FIFO)
+4. Undo Last Distribution (LIFO)
+5. View Pending Queue
+6. Search Request (BST)
+7. Delete Request (BST)
+8. Display All Requests (Inorder & Preorder)
+9. View Distribution History Stack
+0. Exit
+Enter your choice: 4
+Undoing distribution for Req #1002 (Mona El-Sayed, Batch 104, 100 kg)...
+Restored 100 kg to Rice (Sakha 108) (New Stock: 350 kg).
+Request #1002 status updated to Reversed.
+
+===== Main Menu =====
+1. Seed Inventory Menu
+2. Submit Farmer Request
+3. Process Next Request (FIFO)
+4. Undo Last Distribution (LIFO)
+5. View Pending Queue
+6. Search Request (BST)
+7. Delete Request (BST)
+8. Display All Requests (Inorder & Preorder)
+9. View Distribution History Stack
+0. Exit
+Enter your choice: 6
+Enter Request ID to search: 1002
+Found -> Req #1002, Farmer: Mona El-Sayed, Batch: 104, Qty: 100 kg, Status: Reversed
+
+===== Main Menu =====
+1. Seed Inventory Menu
+2. Submit Farmer Request
+3. Process Next Request (FIFO)
+4. Undo Last Distribution (LIFO)
+5. View Pending Queue
+6. Search Request (BST)
+7. Delete Request (BST)
+8. Display All Requests (Inorder & Preorder)
+9. View Distribution History Stack
+0. Exit
+Enter your choice: 2
+Enter Request ID: 1001
+Error: Request ID 1001 already exists.
+
+===== Main Menu =====
+1. Seed Inventory Menu
+2. Submit Farmer Request
+3. Process Next Request (FIFO)
+4. Undo Last Distribution (LIFO)
+5. View Pending Queue
+6. Search Request (BST)
+7. Delete Request (BST)
+8. Display All Requests (Inorder & Preorder)
+9. View Distribution History Stack
+0. Exit
+Enter your choice: 2
+Enter Request ID: 3001
+Enter Farmer Name: Khaled Omar
+Enter Seed Batch ID: 102
+Enter Requested Quantity (kg): 999
+Request #3001 submitted and queued (Status: Pending).
+
+===== Main Menu =====
+1. Seed Inventory Menu
+2. Submit Farmer Request
+3. Process Next Request (FIFO)
+4. Undo Last Distribution (LIFO)
+5. View Pending Queue
+6. Search Request (BST)
+7. Delete Request (BST)
+8. Display All Requests (Inorder & Preorder)
+9. View Distribution History Stack
+0. Exit
+Enter your choice: 3
+Processing Req #3001 (Khaled Omar, Batch 102, 999 kg)...
+Request #3001 REJECTED: Insufficient stock for Corn (Hybrid 10) (Available: 200 kg, Requested: 999 kg).
+
+===== Main Menu =====
+1. Seed Inventory Menu
+2. Submit Farmer Request
+3. Process Next Request (FIFO)
+4. Undo Last Distribution (LIFO)
+5. View Pending Queue
+6. Search Request (BST)
+7. Delete Request (BST)
+8. Display All Requests (Inorder & Preorder)
+9. View Distribution History Stack
+0. Exit
+Enter your choice: 2
+Enter Request ID: 2002
+Enter Farmer Name: Kareem Adel
+Enter Seed Batch ID: 104
+Enter Requested Quantity (kg): 80
+Request #2002 submitted and queued (Status: Pending).
+
+===== Main Menu =====
+1. Seed Inventory Menu
+2. Submit Farmer Request
+3. Process Next Request (FIFO)
+4. Undo Last Distribution (LIFO)
+5. View Pending Queue
+6. Search Request (BST)
+7. Delete Request (BST)
+8. Display All Requests (Inorder & Preorder)
+9. View Distribution History Stack
+0. Exit
+Enter your choice: 2
+Enter Request ID: 2001
+Enter Farmer Name: Tarek Ali
+Enter Seed Batch ID: 101
+Enter Requested Quantity (kg): 50
+Request #2001 submitted and queued (Status: Pending).
+
+===== Main Menu =====
+1. Seed Inventory Menu
+2. Submit Farmer Request
+3. Process Next Request (FIFO)
+4. Undo Last Distribution (LIFO)
+5. View Pending Queue
+6. Search Request (BST)
+7. Delete Request (BST)
+8. Display All Requests (Inorder & Preorder)
+9. View Distribution History Stack
+0. Exit
+Enter your choice: 2
+Enter Request ID: 2003
+Enter Farmer Name: Salma Nabil
+Enter Seed Batch ID: 103
+Enter Requested Quantity (kg): 100
+Request #2003 submitted and queued (Status: Pending).
+
+===== Main Menu =====
+1. Seed Inventory Menu
+2. Submit Farmer Request
+3. Process Next Request (FIFO)
+4. Undo Last Distribution (LIFO)
+5. View Pending Queue
+6. Search Request (BST)
+7. Delete Request (BST)
+8. Display All Requests (Inorder & Preorder)
+9. View Distribution History Stack
+0. Exit
+Enter your choice: 6
+Enter Request ID to search: 2001
+Found -> Req #2001, Farmer: Tarek Ali, Batch: 101, Qty: 50 kg, Status: Pending
+
+===== Main Menu =====
+1. Seed Inventory Menu
+2. Submit Farmer Request
+3. Process Next Request (FIFO)
+4. Undo Last Distribution (LIFO)
+5. View Pending Queue
+6. Search Request (BST)
+7. Delete Request (BST)
+8. Display All Requests (Inorder & Preorder)
+9. View Distribution History Stack
+0. Exit
+Enter your choice: 8
+Total Requests in BST: 6
+Inorder:
+  Req #1001, Farmer: Ahmed Hassan, Batch: 101, Qty: 120 kg, Status: Approved
+  Req #1002, Farmer: Mona El-Sayed, Batch: 104, Qty: 100 kg, Status: Reversed
+  Req #2001, Farmer: Tarek Ali, Batch: 101, Qty: 50 kg, Status: Pending
+  Req #2002, Farmer: Kareem Adel, Batch: 104, Qty: 80 kg, Status: Pending
+  Req #2003, Farmer: Salma Nabil, Batch: 103, Qty: 100 kg, Status: Pending
+  Req #3001, Farmer: Khaled Omar, Batch: 102, Qty: 999 kg, Status: Rejected
+Preorder:
+  Req #1001, Farmer: Ahmed Hassan, Batch: 101, Qty: 120 kg, Status: Approved
+  Req #1002, Farmer: Mona El-Sayed, Batch: 104, Qty: 100 kg, Status: Reversed
+  Req #3001, Farmer: Khaled Omar, Batch: 102, Qty: 999 kg, Status: Rejected
+  Req #2002, Farmer: Kareem Adel, Batch: 104, Qty: 80 kg, Status: Pending
+  Req #2001, Farmer: Tarek Ali, Batch: 101, Qty: 50 kg, Status: Pending
+  Req #2003, Farmer: Salma Nabil, Batch: 103, Qty: 100 kg, Status: Pending
+
+===== Main Menu =====
+1. Seed Inventory Menu
+2. Submit Farmer Request
+3. Process Next Request (FIFO)
+4. Undo Last Distribution (LIFO)
+5. View Pending Queue
+6. Search Request (BST)
+7. Delete Request (BST)
+8. Display All Requests (Inorder & Preorder)
+9. View Distribution History Stack
+0. Exit
+Enter your choice: 7
+Enter Request ID to delete from BST: 2002
+Request #2002 deleted from BST.
+
+===== Main Menu =====
+1. Seed Inventory Menu
+2. Submit Farmer Request
+3. Process Next Request (FIFO)
+4. Undo Last Distribution (LIFO)
+5. View Pending Queue
+6. Search Request (BST)
+7. Delete Request (BST)
+8. Display All Requests (Inorder & Preorder)
+9. View Distribution History Stack
+0. Exit
+Enter your choice: 8
+Total Requests in BST: 5
+Inorder:
+  Req #1001, Farmer: Ahmed Hassan, Batch: 101, Qty: 120 kg, Status: Approved
+  Req #1002, Farmer: Mona El-Sayed, Batch: 104, Qty: 100 kg, Status: Reversed
+  Req #2001, Farmer: Tarek Ali, Batch: 101, Qty: 50 kg, Status: Pending
+  Req #2003, Farmer: Salma Nabil, Batch: 103, Qty: 100 kg, Status: Pending
+  Req #3001, Farmer: Khaled Omar, Batch: 102, Qty: 999 kg, Status: Rejected
+Preorder:
+  Req #1001, Farmer: Ahmed Hassan, Batch: 101, Qty: 120 kg, Status: Approved
+  Req #1002, Farmer: Mona El-Sayed, Batch: 104, Qty: 100 kg, Status: Reversed
+  Req #3001, Farmer: Khaled Omar, Batch: 102, Qty: 999 kg, Status: Rejected
+  Req #2003, Farmer: Salma Nabil, Batch: 103, Qty: 100 kg, Status: Pending
+  Req #2001, Farmer: Tarek Ali, Batch: 101, Qty: 50 kg, Status: Pending
+
+===== Main Menu =====
+1. Seed Inventory Menu
+2. Submit Farmer Request
+3. Process Next Request (FIFO)
+4. Undo Last Distribution (LIFO)
+5. View Pending Queue
+6. Search Request (BST)
+7. Delete Request (BST)
+8. Display All Requests (Inorder & Preorder)
+9. View Distribution History Stack
+0. Exit
+Enter your choice: 0
+Exiting Seed Distribution Manager. Goodbye!
